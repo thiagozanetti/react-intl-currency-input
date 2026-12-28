@@ -80,7 +80,7 @@ describe('modern tooling configuration', () => {
   });
 
   it('keeps TypeScript on the current supported compatible major', () => {
-    expect(packageJson.devDependencies.typescript).toMatch(/^\^?5\.9\./);
+    expect(packageJson.devDependencies.typescript).toMatch(/^\^?7\./);
   });
 
   it('uses the planned modern library bundler', () => {
@@ -116,7 +116,7 @@ describe('modern tooling configuration', () => {
     expect(packageJson.devDependencies).toEqual(
       expect.objectContaining({
         '@biomejs/biome': expect.stringMatching(/^\^?2\./),
-        typescript: expect.stringMatching(/^\^?5\.9\./),
+        typescript: expect.stringMatching(/^\^?7\./),
         vite: expect.stringMatching(/^\^?8\./),
         vitest: expect.stringMatching(/^\^?5\./),
         '@vitejs/plugin-react': expect.stringMatching(/^\^?6\./),
